@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>凌飛 116 年度尾牙</title>
+<meta name="claude:search" content="凌飛 116 年度尾牙邀請函互動網頁：羽球同樂會與年度尾牙的日期、地點、交通、時程、分隊與紀念品，並可直接線上報名、填寫員工 POLO 衫尺寸，還有三分鐘羽球打磚塊小遊戲。版面仿運動雜誌跨頁，橘黑白配色、粗黑大標與彩色照片。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 熱血、輕鬆的運動雜誌口吻，像同事間的邀約
+   IDEA: 一本運動雜誌的跨頁特輯，每一節是一個跨頁
+   PICTURE: 橘色主視覺標題塊＋彩色照片與偏移的橘色色塊
+   COLOUR/TYPE: 水磨石灰地、白紙、橘 #f39200、墨黑；Anton + Noto Sans TC 900，橘色斜體副標
+   LAYOUT: 單欄紙頁堆疊，大螢幕左右跨頁，手機直排；底部固定「立即回覆」 */
+:root{color-scheme:light dark;--bg:light-dark(#e4e2df,#1b1a19);--paper:light-dark(#ffffff,#262423);--ink:light-dark(#151515,#f3f1ee);--mute:light-dark(#5d5a56,#b9b4ad);--line:light-dark(#e3e0dc,#3a3734);--or:#f39200;--or2:light-dark(#c96f00,#ffad3b);--soft:light-dark(#fff4e5,#3a2a14)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;color:var(--ink);font:16px/1.65 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip;background:var(--bg);background-image:radial-gradient(light-dark(#bdb9b4,#2c2a28) 1px,transparent 1.4px),radial-gradient(light-dark(#d3cfca,#242220) 1.5px,transparent 2px);background-size:17px 19px,29px 23px;background-position:0 0,7px 11px}
+h1,h2,h3{margin:0;line-height:1.05;font-weight:900;text-wrap:balance}
+.disp{font-family:Anton,"Noto Sans TC",sans-serif;font-weight:400;letter-spacing:.01em}
+.sub{color:var(--or2);font-style:italic;font-weight:900;font-size:clamp(19px,2.6vw,24px);line-height:1.3}
+.paper{background:var(--paper);max-width:1180px;margin:0 auto 28px;box-shadow:0 18px 40px -22px rgba(0,0,0,.45);position:relative}
+.pad{padding:clamp(26px,4.5vw,60px) clamp(18px,5vw,64px)}
+.sec-h{font-size:clamp(34px,6vw,52px);margin-bottom:6px}
+.muted{color:var(--mute)}
+img{display:block;max-width:100%}
+a{color:var(--or2)}
+button,input{font:inherit}
+:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<script>
+fetch('https://script.google.com/macros/s/AKfycbzPozqMTLcqvwWngHqFhznYuTBVbzwU_lfKLAFkOjDBKlBcSKmmRmLEVlj7pbqWR90O/exec?action=status').then(r=>r.json()).then(j=>{if(j&&j.closed){document.title='此網頁已關閉';document.body.innerHTML='<p style="margin:0;min-height:100vh;display:grid;place-items:center;font:17px sans-serif;color:#555;background:#fff">此網頁已關閉。</p>'}}).catch(()=>{});
+</script>
+
+<style>
+.nav{position:sticky;top:0;z-index:20;background:var(--ink);color:var(--paper)}
+.nav .in{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:4px;overflow-x:auto;scrollbar-width:none;padding:0 10px}
+.nav .brand{font-family:Anton,sans-serif;font-size:18px;color:var(--or);padding:12px 12px 12px 4px;white-space:nowrap}
+.nav a{color:inherit;text-decoration:none;white-space:nowrap;padding:14px 11px;font-weight:700;font-size:15px}
+.nav a:hover{color:var(--or)}
+.nav .in>*{flex:none}
+@media(max-width:600px){.nav .brand{display:none}.nav a{padding:14px 9px}}
+</style>
+<nav class="nav"><div class="in">
+  <span class="brand">LING FEI 2027</span>
+  <a href="#info">活動資訊</a><a href="#traffic">交通</a><a href="#schedule">時程</a><a href="#teams">分隊</a><a href="#games">羽球活動</a><a href="#gifts">紀念品</a><a href="#play">小遊戲</a>
+</div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,1fr);margin-top:28px;--hp:clamp(24px,3vw,36px)}
+.hero .ph{background:var(--or);display:flex;align-items:center;padding:var(--hp) calc(var(--hp) + 12px) calc(var(--hp) + 12px) var(--hp)}
+.hero .ph figure{margin:0;width:100%;position:relative}
+.hero .ph img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#191919;border:5px solid #151515;box-shadow:12px 12px 0 #151515}
+.hero .ph figcaption{position:absolute;left:-5px;top:-14px;background:#151515;color:var(--or);font-family:Anton,sans-serif;font-size:14px;letter-spacing:.06em;padding:3px 10px}
+.hero .tx{padding:var(--hp) clamp(18px,4vw,52px) calc(var(--hp) + 12px);display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;gap:14px}
+.hero .tx .top{display:flex;flex-direction:column;align-items:flex-start}
+.hero .kick{font-family:Anton,sans-serif;font-size:clamp(18px,1.8vw,21px);color:var(--or2);letter-spacing:.04em;line-height:1;margin-top:-2px}
+.hero h1{font-size:clamp(46px,5.2vw,68px);line-height:1;letter-spacing:.02em;margin:6px 0 12px}
+.hero .ed{font-weight:900;font-size:17px;border-top:4px solid var(--or);padding-top:10px}
+.hero .tx .sub{margin:0}
+.hero .date{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;margin:0}
+.hero .date b{font-family:Anton,sans-serif;font-size:clamp(30px,3.2vw,36px);font-weight:400;line-height:1}
+.cta{display:inline-block;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:900;padding:13px 26px;font-size:17px}
+.cta:hover{background:var(--or);color:#151515}
+@media(max-width:1040px){.hero{grid-template-columns:1fr}.hero .ph{justify-content:center}.hero .ph figure{max-width:640px}.hero .tx{gap:18px}}
+</style>
+<header class="paper hero" id="top">
+  <div class="ph"><figure><img src="img/hero.webp" alt="LING FEI ANNUAL PARTY 2027 主視覺動畫"><figcaption>2027.01.24 SUN.</figcaption></figure></div>
+  <div class="tx">
+    <div class="top">
+      <div class="kick">LING FEI ANNUAL PARTY 2027</div>
+      <h1>羊帆起飛<br>大展身手</h1>
+      <div class="ed">凌飛 116 年度尾牙 × 羽球同樂會</div>
+    </div>
+    <p class="sub">打球不打卡，揮拍迎招財。<br>運動健康身體好，尾牙獎金不可少！</p>
+    <div class="date"><b>2027.01.24</b><span>星期日｜09:30 羽球館報到</span></div>
+    <a class="cta" href="#rsvp">立即填寫報名回覆</a>
+  </div>
+</header>
+
+<style>
+.letter{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(20px,4vw,56px)}
+.letter p{margin:0 0 12px}
+.facts{display:grid;gap:14px}
+.fact{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;border-top:2px solid var(--ink);padding-top:10px}
+.fact .t{font-family:Anton,sans-serif;font-size:24px;line-height:1.1}
+.fact h3{font-size:19px;margin-bottom:2px}
+.fact p{margin:0}
+.tag{display:inline-block;background:var(--or);color:#151515;font-weight:900;font-size:13px;padding:1px 8px;margin-bottom:6px}
+@media(max-width:760px){.letter{grid-template-columns:1fr}}
+</style>
+<section class="paper pad" id="info">
+  <div class="letter">
+    <div>
+      <h2 class="sec-h">邀請函</h2>
+      <p class="sub" style="margin-bottom:16px">羊帆起飛・大展身手</p>
+      <p>平常我們忙著搭展、撤展、趕圖、趕進度，這一天，換我們放下工作，大展身手！</p>
+      <p>不比提案、不趕截稿，只比默契、體力和一點點運氣。羽球打得好不好不重要，笑得開心、玩得盡興才是重點！</p>
+      <p>上午揮拍流流汗，下午紅包拿滿滿！帶著你的好心情，也歡迎帶上家人，一起動一動、領紅包，為新的一年累積滿滿的好運與活力。</p>
+      <p style="font-weight:900">2027 一起羊帆起飛，好運開展！</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><div class="t">09:30<br>11:45</div><div><span class="tag">上午｜羽球趣味競賽</span><h3>千盛羽球館</h3><a href="https://share.google/xwxjtfn2Uv3x4Fv30" target="_blank" rel="noopener">開啟 Google 地圖</a></div></div>
+      <div class="fact"><div class="t">12:10<br>14:00</div><div><span class="tag">中午｜年度尾牙饗宴</span><h3>和逸飯店・逸市集</h3><p class="muted">桃園市中壢區春德路 101 號 2 樓</p><a href="https://www.google.com/maps/search/?api=1&query=%E5%92%8C%E9%80%B8%E9%A3%AF%E5%BA%97%E6%A1%83%E5%9C%92%E9%A4%A8+%E9%80%B8%E5%B8%82%E9%9B%86" target="_blank" rel="noopener">開啟 Google 地圖</a></div></div>
+      <div class="fact"><div class="t">WHO</div><div><h3>全體同仁＋眷屬</h3><p class="muted">大人小孩一起來，眷屬限直系親屬</p></div></div>
+      <div class="fact"><div class="t">WEAR</div><div><h3>輕便運動服裝和好心情</h3><p class="muted">請帶一套替換衣物；不需自備球拍，有的話也歡迎帶來</p></div></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.tabs{display:flex;gap:0;margin:22px 0 0;border-bottom:3px solid var(--ink);overflow-x:auto}
+.tabs button{border:0;background:none;color:var(--ink);padding:12px 18px;font-weight:900;font-size:17px;cursor:pointer;white-space:nowrap;min-height:44px}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--paper)}
+.pane{display:none;padding-top:24px}
+.pane.on{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(18px,3.5vw,44px);align-items:start}
+.pane .mapbox{position:relative;padding:14px 14px 0 0}
+.pane .mapbox::before{content:"";position:absolute;inset:0 0 14px 14px;background:var(--or)}
+.pane .mapbox img{position:relative;width:100%}
+.route{display:flex;align-items:center;gap:10px;font-weight:900;font-size:20px;margin:4px 0 10px;flex-wrap:wrap}
+.route i{font-style:normal;color:var(--or2)}
+.stat{display:flex;gap:22px;margin:8px 0 14px}
+.stat b{font-family:Anton,sans-serif;font-weight:400;font-size:34px;line-height:1}
+.stat span{display:block;font-size:13px;color:var(--mute)}
+.note{background:var(--soft);border-left:5px solid var(--or);padding:12px 14px;margin:14px 0}
+.tbl{border:1px solid var(--line);padding:8px;background:#fff;margin-top:8px}
+.tbl img{margin:0 auto}
+.small{font-size:13px;color:var(--mute)}
+.vg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:12px}
+.vg figure{margin:0}.vg img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.vg figcaption{font-size:13px;font-weight:700;margin-top:4px}
+@media(max-width:520px){.vg{grid-template-columns:repeat(2,minmax(0,1fr))}.vg figure:last-child{grid-column:1/-1}}
+.pane.wide .mapbox{grid-column:1/-1}
+@media(max-width:760px){.pane.on{grid-template-columns:1fr}}
+</style>
+<section class="paper pad" id="traffic">
+  <h2 class="sec-h">交通資訊</h2>
+  <p class="sub">台北同仁請相約同一車次，一起搭計程車前往。</p>
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-p="p-tra">搭台鐵</button>
+    <button role="tab" aria-selected="false" data-p="p-hsr">搭高鐵</button>
+    <button role="tab" aria-selected="false" data-p="p-loc">自行前往／活動地點</button>
+  </div>
+  <div class="pane on" id="p-tra" role="tabpanel">
+    <div>
+      <div class="route">內壢火車站 <i>→</i> 千盛羽球館</div>
+      <div class="stat"><div><b>14</b><span>計程車分鐘</span></div><div><b>4.6</b><span>公里</span></div></div>
+      <p>搭台鐵到內壢火車站，再轉計程車到羽球館。</p>
+      <h3 style="font-size:18px;margin-top:16px">建議台鐵車次</h3>
+      <div class="tbl"><img src="img/tra_table.jpg" alt="建議台鐵區間車車次表"></div>
+      <p class="small">以台鐵公告為準</p>
+    </div>
+    <div class="mapbox"><img src="img/tra_map.jpg" alt="內壢火車站到千盛羽球館路線圖"></div>
+  </div>
+  <div class="pane wide" id="p-hsr" role="tabpanel">
+    <div>
+      <div class="route">高鐵桃園站 <i>→</i> 千盛羽球館</div>
+      <div class="stat"><div><b>13</b><span>計程車分鐘</span></div><div><b>4.7</b><span>公里</span></div></div>
+      <p>搭高鐵到桃園站，再轉計程車到羽球館。</p>
+    </div>
+    <div>
+      <h3 style="font-size:18px;margin:4px 0 0">建議高鐵班次</h3>
+      <div class="tbl"><img src="img/hsr_table.jpg" alt="建議高鐵班次表"></div>
+      <p class="small">以高鐵公告為準</p>
+    </div>
+    <div class="mapbox"><img src="img/hsr_map.jpg" alt="高鐵桃園站到千盛羽球館路線圖"></div>
+  </div>
+  <div class="pane" id="p-loc" role="tabpanel">
+    <div>
+      <div class="route">自行前往</div>
+      <p>開車、騎車或家人接送的同仁，請直接前往羽球館，<b>09:30 報到</b>。</p>
+      <p><b>上午｜千盛羽球館</b><br><a href="https://share.google/xwxjtfn2Uv3x4Fv30" target="_blank" rel="noopener">開啟 Google 地圖導航</a></p>
+      <p><b>中午｜和逸飯店・逸市集</b><br><span class="muted">桃園市中壢區春德路 101 號 2 樓</span><br><a href="https://www.google.com/maps/search/?api=1&query=%E5%92%8C%E9%80%B8%E9%A3%AF%E5%BA%97%E6%A1%83%E5%9C%92%E9%A4%A8+%E9%80%B8%E5%B8%82%E9%9B%86" target="_blank" rel="noopener">開啟 Google 地圖導航</a></p>
+      <p class="small">11:45 上午活動結束後，一起移動到和逸飯店，12:10 入座。</p>
+      <div class="vg">
+        <figure><img src="img/venue_qs_front.jpg" alt="千盛羽球館入口"><figcaption>千盛羽球館・入口</figcaption></figure>
+        <figure><img src="img/venue_qs_aerial.jpg" alt="千盛羽球館空拍與停車場"><figcaption>千盛羽球館・外觀與停車場</figcaption></figure>
+        <figure><img src="img/venue_hotel.jpg" alt="和逸飯店"><figcaption>和逸飯店・逸市集</figcaption></figure>
+      </div>
+    </div>
+    <div class="mapbox"><img src="img/venue_qs_court.jpg" alt="千盛羽球館球場內部"></div>
+  </div>
+  <div class="note"><b>共乘計程車：</b>至少 2 人一台，3–4 人一台更好（公司表達感謝），車資收據請交給孝嬋。</div>
+</section>
+
+<style>
+.sch{list-style:none;margin:20px 0 0;padding:0}
+.sch li{display:grid;grid-template-columns:130px minmax(0,1fr);gap:16px;padding:12px 0;border-bottom:1px solid var(--line)}
+.sch .tm{font-family:Anton,sans-serif;font-size:22px;line-height:1.2;white-space:nowrap}
+.sch .pl{font-size:13px;color:var(--mute)}
+.sch .div{display:block;background:var(--ink);color:var(--paper);font-weight:900;padding:6px 12px;border:0;margin-top:14px}
+.sch .noon .tm{color:var(--or2)}
+@media(max-width:520px){.sch li{grid-template-columns:96px minmax(0,1fr);gap:10px}.sch .tm{font-size:18px}}
+</style>
+<section class="paper pad" id="schedule">
+  <h2 class="sec-h">摘要時程表</h2>
+  <p class="sub">上午揮拍流流汗，中午紅包拿滿滿。</p>
+  <ol class="sch">
+    <li class="div">上午｜千盛羽球館</li>
+    <li><span class="tm">09:30</span><span>報到、抽籤分隊、熱身</span></li>
+    <li><span class="tm">09:45</span><span>開場說明</span></li>
+    <li><span class="tm">09:55–10:55</span><span>闖關輪站：發球打靶、接球比賽、清空場地大亂鬥</span></li>
+    <li><span class="tm">11:05–11:40</span><span>晉級賽</span></li>
+    <li><span class="tm">11:40</span><span>公布上午積分、大合照</span></li>
+    <li><span class="tm">11:45–12:10</span><span>移動到和逸</span></li>
+    <li class="div">中午｜和逸飯店・逸市集</li>
+    <li class="noon"><span class="tm">12:10</span><span>入座、老闆致詞、開席</span></li>
+    <li class="noon"><span class="tm">12:40</span><span>尾牙活動 ①（當天揭曉）</span></li>
+    <li class="noon"><span class="tm">13:15</span><span>尾牙活動 ②（當天揭曉）</span></li>
+    <li class="noon"><span class="tm">13:30</span><span>尾牙活動 ③（當天揭曉）</span></li>
+    <li class="noon"><span class="tm">13:40</span><span>尾牙抽獎與頒獎</span></li>
+    <li class="noon"><span class="tm">13:50–14:00</span><span>公布總積分、頒團體獎金、合照</span></li>
+  </ol>
+</section>
+
+<style>
+.teams{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:22px 0 18px}
+.team{color:#fff;padding:18px 16px 16px;min-height:150px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.team .nm{font-size:30px;font-weight:900;line-height:1.1}
+.team .ni{font-size:18px;font-weight:900;font-style:italic;opacity:.95}
+.team .bg{position:absolute;right:-6px;bottom:-22px;font-family:Anton,sans-serif;font-size:96px;line-height:1;opacity:.18}
+.t-r{background:#e2384d}.t-y{background:#f2b705;color:#151515}.t-b{background:#2f8fdd}.t-g{background:#22a565}
+.rules{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 28px;padding:0;margin:0;list-style:none}
+.rules li{border-top:2px solid var(--ink);padding-top:8px}
+@media(max-width:860px){.teams{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.rules{grid-template-columns:1fr}.team{min-height:120px}.team .nm{font-size:26px}}
+</style>
+<section class="paper pad" id="teams">
+  <h2 class="sec-h">四隊大對決</h2>
+  <p class="sub">09:30 報到時現場抽籤分隊，眷屬跟著家人同隊。</p>
+  <div class="teams">
+    <div class="team t-r"><span class="nm">紅隊</span><span class="ni">熱血戰神</span></div>
+    <div class="team t-y"><span class="nm">黃隊</span><span class="ni">閃電先鋒</span></div>
+    <div class="team t-b"><span class="nm">藍隊</span><span class="ni">疾風王者</span></div>
+    <div class="team t-g"><span class="nm">綠隊</span><span class="ni">常勝軍團</span></div>
+  </div>
+  <ul class="rules">
+    <li>上午羽球競賽、中午尾牙活動都用同一隊，積分一路累計</li>
+    <li>依總積分頒發團體獎金，另有尾牙抽獎與頒獎</li>
+    <li>小朋友也能一起上場，部分項目小朋友得分加倍</li>
+    <li>你會分到哪一隊？當天抽籤揭曉！</li>
+  </ul>
+</section>
+
+<style>
+.games{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:22px;border:3px solid var(--ink)}
+.game{padding:18px 16px;border-right:3px solid var(--ink)}
+.game:last-child{border-right:0}
+.game .n{font-family:Anton,sans-serif;font-size:44px;line-height:1;color:var(--or)}
+.game h3{font-size:21px;margin:6px 0 8px}
+.game p{margin:0;font-size:15px}
+@media(max-width:860px){.games{grid-template-columns:repeat(2,minmax(0,1fr))}.game:nth-child(2){border-right:0}.game:nth-child(-n+2){border-bottom:3px solid var(--ink)}}
+@media(max-width:520px){.games{grid-template-columns:1fr}.game{border-right:0!important;border-bottom:3px solid var(--ink)}.game:last-child{border-bottom:0}}
+</style>
+<section class="paper pad" id="games">
+  <h2 class="sec-h">羽球活動簡介</h2>
+  <p class="sub">09:30–11:45｜不會打球也沒關係，重在參與。</p>
+  <div class="games">
+    <div class="game"><div class="n">1</div><h3>發球打靶</h3><p>每人發 5 球，把羽球打進地上的 10／20／30 分目標圈，全隊分數加總。</p></div>
+    <div class="game"><div class="n">2</div><h3>接球比賽</h3><p>隊友發球，其他人拿紅白塑膠袋、洗臉盆、捕魚網接球，5 分鐘內接最多的隊伍獲勝。</p></div>
+    <div class="game"><div class="n">3</div><h3>清空場地大亂鬥</h3><p>哨音一響，用手丟或用拍子打，把自己場上的羽球送到對面，5 分鐘後球少的隊伍獲勝。</p></div>
+    <div class="game"><div class="n">4</div><h3>晉級賽</h3><p>每隊派 2 組雙打，一路晉級打到冠軍戰。</p></div>
+  </div>
+</section>
+
+<style>
+.gifts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(22px,3.4vw,40px) clamp(16px,3vw,32px);margin-top:24px}
+.gift{margin:0;cursor:zoom-in;background:none;border:0;padding:0;text-align:left;color:inherit;font:inherit}
+.gift .fr{position:relative;padding:12px 12px 0 0}
+.gift .fr::before{content:"";position:absolute;inset:0 0 12px 12px;background:var(--or)}
+.gift img{position:relative;width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .3s}
+.gift:hover img{transform:translate(-4px,4px)}
+.gift h3{font-size:22px;margin:12px 0 2px}
+.gift p{margin:0;color:var(--mute);font-size:15px}
+.gift.feat{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(20px,3.4vw,44px);align-items:center;padding-bottom:clamp(22px,3.4vw,40px);border-bottom:3px solid var(--ink)}
+.gift.feat .gk{display:inline-block;background:var(--ink);color:var(--or);font-weight:900;font-size:13px;padding:2px 10px}
+.gift.feat h3{font-size:clamp(30px,4vw,44px);margin:10px 0 12px}
+.gift.feat p{font-size:16px;color:var(--ink)}
+.gift.feat .gn{margin-top:14px;padding-top:12px;border-top:2px solid var(--ink);font-weight:700;font-size:15px}
+.lb{border:0;padding:0;background:transparent;max-width:min(94vw,1000px)}
+.lb::backdrop{background:rgba(0,0,0,.82)}
+.lb img{width:100%;max-height:84vh;object-fit:contain}
+.lb button{position:absolute;top:8px;right:8px;width:44px;height:44px;border:0;background:var(--or);color:#151515;font-size:24px;font-weight:900;cursor:pointer}
+.lb p{color:#fff;margin:8px 0 0;font-weight:700}
+@media(max-width:700px){.gift.feat{grid-template-columns:1fr}}
+@media(max-width:560px){.gifts{grid-template-columns:1fr}}
+</style>
+<section class="paper pad" id="gifts">
+  <h2 class="sec-h">紀念品</h2>
+  <p class="sub">人人有獎，開心回家！點照片可放大。</p>
+  <div class="gifts">
+    <button class="gift feat" data-cap="限定 POLO 衫（袖口 LingFei 羽球刺繡徽章）"><div class="fr"><img src="img/polo.jpg" alt="限定 POLO 衫與袖章"></div><div class="gt"><span class="gk">報名時填尺寸</span><h3>限定 POLO 衫</h3><p>黑色 POLO 衫，袖口有 LingFei 羽球刺繡徽章。</p><p class="gn">尺寸 S／M／L／XL，請在下方報名時填寫本人尺寸</p></div></button>
+    <button class="gift" data-cap="限定運動水瓶 400 ml"><div class="fr"><img src="img/bottle.jpg" alt="限定運動水瓶"></div><h3>限定運動水瓶 400 ml</h3><p>附登山扣，運動通勤都好帶</p></button>
+    <button class="gift" data-cap="限定壓克力鑰匙圈／盲袋（四款造型＋神秘隱藏版）"><div class="fr"><img src="img/keychain.jpg" alt="限定壓克力鑰匙圈，四款造型與神秘隱藏版"></div><h3>限定壓克力鑰匙圈／盲袋</h3><p>四款造型＋神秘隱藏版，盲袋隨機，抽到哪隻看手氣</p></button>
+  </div>
+  <dialog class="lb" id="lb"><img id="lbImg" alt=""><p id="lbCap"></p><button type="button" id="lbX" aria-label="關閉">×</button></dialog>
+</section>
+
+
+<style>
+.rs{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(20px,4vw,56px)}
+.rs .side{background:var(--or);color:#151515;padding:26px 22px;align-self:start}
+.rs .side h2{font-size:clamp(40px,6vw,56px)}
+.rs .side p{margin:12px 0 0;font-weight:500}
+form{display:grid;gap:22px}
+.q>label,.q>.lbl{display:block;font-weight:900;font-size:18px;margin-bottom:8px}
+.q .req{color:var(--or2)}
+.q .hint{font-size:13px;color:var(--mute);margin:-4px 0 8px}
+input[type=text]{width:100%;min-height:48px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);padding:10px 12px;font-size:17px;border-radius:0}
+.opts{display:grid;gap:8px}
+.opts.c4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.opts input{position:absolute;opacity:0;pointer-events:none}
+.opts label{position:relative;display:flex;align-items:center;justify-content:center;text-align:center;min-height:48px;border:2px solid var(--ink);padding:8px 10px;font-weight:700;cursor:pointer;background:var(--paper)}
+.opts label:has(input:checked){background:var(--ink);color:var(--paper)}
+.opts label:has(input:focus-visible){outline:3px solid var(--or);outline-offset:2px}
+.step{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.stp{display:flex;align-items:center;justify-content:space-between;border:2px solid var(--ink);padding:6px 6px 6px 14px;gap:6px}
+.stp b{font-family:Anton,sans-serif;font-weight:400;font-size:28px;min-width:1.4em;text-align:center}
+.stp button{width:44px;height:44px;border:0;background:var(--ink);color:var(--paper);font-size:22px;font-weight:900;cursor:pointer}
+.stp button:disabled{opacity:.3;cursor:default}
+.stp span{font-weight:700}
+.submit{min-height:56px;border:0;background:var(--ink);color:var(--paper);font-weight:900;font-size:19px;cursor:pointer}
+.submit:hover{background:var(--or);color:#151515}
+.submit:disabled{opacity:.5;cursor:wait}
+.err{color:#d12b2b;font-weight:700;margin:0;min-height:1.2em}
+.done{display:none;border:3px solid var(--ink);padding:24px}
+.done.on{display:block}
+.done h3{font-size:30px}
+.done dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;margin:14px 0}
+.done dt{color:var(--mute)}.done dd{margin:0;font-weight:700}
+.ghost{background:none;border:2px solid var(--ink);color:var(--ink);font-weight:900;min-height:46px;padding:0 18px;cursor:pointer}
+@media(max-width:760px){.rs{grid-template-columns:1fr}}
+@media(max-width:460px){.step{grid-template-columns:1fr}}
+</style>
+<section class="paper pad" id="rsvp">
+  <div class="rs">
+    <div class="side">
+      <h2>報名回覆</h2>
+      <p class="sub" style="color:#151515">一分鐘填完，幫我們備好位子與你的紀念 POLO 衫。</p>
+      <p>資料有變動時，重新填寫一次即可，以最新一筆回覆為準。</p>
+      <p id="demo" style="display:none;background:#151515;color:#fff;padding:8px 10px;font-size:14px">預覽模式：此頁面只供檢視版面，送出不會寫入試算表。</p>
+    </div>
+    <div>
+      <form id="f" novalidate>
+        <div class="q"><label for="name">姓名 <span class="req">*</span></label><input type="text" id="name" name="name" autocomplete="name" maxlength="20" placeholder="請填寫本名"></div>
+        <div class="q"><span class="lbl">攜眷人數</span><p class="hint">限直系親屬，不含本人；沒有攜眷請維持 0</p>
+          <div class="step">
+            <div class="stp"><span>大人</span><button type="button" data-k="adults" data-d="-1" aria-label="大人減一">−</button><b id="adults">0</b><button type="button" data-k="adults" data-d="1" aria-label="大人加一">+</button></div>
+            <div class="stp"><span>小孩</span><button type="button" data-k="kids" data-d="-1" aria-label="小孩減一">−</button><b id="kids">0</b><button type="button" data-k="kids" data-d="1" aria-label="小孩加一">+</button></div>
+          </div></div>
+        <div class="q"><span class="lbl">如何前往羽球館 <span class="req">*</span></span>
+          <div class="opts"><label><input type="radio" name="transport" value="自行前往">自行前往</label><label><input type="radio" name="transport" value="搭乘台鐵">搭乘台鐵（內壢站轉計程車）</label><label><input type="radio" name="transport" value="搭乘高鐵">搭乘高鐵（桃園站轉計程車）</label></div></div>
+        <div class="q"><span class="lbl">紀念 POLO 衫尺寸 <span class="req">*</span></span><p class="hint">只需填寫員工本人的尺寸，眷屬不用填</p>
+          <div class="opts c4"><label><input type="radio" name="size" value="S">S</label><label><input type="radio" name="size" value="M">M</label><label><input type="radio" name="size" value="L">L</label><label><input type="radio" name="size" value="XL">XL</label></div></div>
+        <p class="err" id="err" role="alert"></p>
+        <button class="submit" type="submit" id="sb">送出回覆</button>
+      </form>
+      <div class="done" id="done" aria-live="polite">
+        <h3>收到你的回覆了！</h3>
+        <dl id="doneDl"></dl>
+        <p class="muted">1/24 早上 09:30 羽球館見，記得穿輕便運動服！填完不妨到下面玩一局羽球打磚塊熱身。</p>
+        <button class="ghost" type="button" id="again">重新填寫</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.gm{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,420px);gap:clamp(20px,4vw,48px);align-items:start}
+.gm .rules{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.gm .rules li{border-top:2px solid var(--ink);padding-top:8px}
+.hud{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:8px}
+.hud div{background:var(--ink);color:var(--paper);padding:6px 10px}
+.hud span{display:block;font-size:13px;opacity:.75}
+.hud b{font-family:Anton,sans-serif;font-weight:400;font-size:26px;line-height:1.1}
+.hud .tm b{color:var(--or)}
+.stage{position:relative;aspect-ratio:2/3;background:#151515;outline:6px solid var(--or);outline-offset:-6px}
+.stage canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;display:block}
+.ov{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;color:#fff;background:rgba(21,21,21,.86);padding:20px}
+.ov.hide{display:none}
+.ov h3{font-family:Anton,"Noto Sans TC",sans-serif;font-weight:400;font-size:44px;color:var(--or)}
+.ov p{margin:0;max-width:28em}
+.ov .big{font-family:Anton,sans-serif;font-size:64px;line-height:1}
+.ov button{min-height:50px;padding:0 28px;border:0;background:var(--or);color:#151515;font-weight:900;font-size:18px;cursor:pointer;margin-top:6px}
+.gbar{display:flex;gap:8px;margin-top:10px}
+.gbar button{flex:1;min-height:44px;border:2px solid var(--ink);background:var(--paper);color:var(--ink);font-weight:900;cursor:pointer}
+@media(max-width:760px){.gm{grid-template-columns:1fr}.gm .side2{order:2}}
+</style>
+<section class="paper pad" id="play">
+  <div class="gm">
+    <div class="side2">
+      <h2 class="sec-h">羽球打磚塊</h2>
+      <p class="sub">三分鐘，揮拍把磚塊全部打掉！</p>
+      <ul class="rules">
+        <li>羽毛球從上方掉下來，移動球拍把它打回去，撞碎磚塊得分</li>
+        <li>電腦用滑鼠或左右方向鍵，手機直接在球場上左右滑動</li>
+        <li>越上排的磚塊分數越高，連續擊中有連擊加分</li>
+        <li>磚塊全清空進下一關、球速變快；掉球不扣分但連擊歸零</li>
+        <li>打碎磚塊會掉落獎品，用球拍接住加分：金幣 +20、紅包 +50、錢袋 +80、元寶 +100</li>
+        <li>時間到看總分，你的最高分會記在這支手機上</li>
+      </ul>
+      <p class="muted" style="margin-top:14px">本機最高分：<b id="best">0</b></p>
+    </div>
+    <div>
+      <div class="hud">
+        <div class="tm"><span>時間</span><b id="gT">3:00</b></div>
+        <div><span>分數</span><b id="gS">0</b></div>
+        <div><span>關卡／掉球</span><b id="gL">1／0</b></div>
+      </div>
+      <div class="stage" id="stage">
+        <canvas id="cv" aria-label="羽球打磚塊遊戲畫面"></canvas>
+        <div class="ov" id="ov">
+          <h3>READY?</h3>
+          <p>移動球拍接住掉下來的羽毛球，三分鐘內打掉越多磚塊越好。磚塊掉出的金幣、紅包、錢袋、元寶也別放過！</p>
+          <button type="button" id="gGo">開始遊戲</button>
+        </div>
+      </div>
+      <div class="gbar"><button type="button" id="gP">暫停</button><button type="button" id="gR">重新開始</button></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{max-width:1180px;margin:0 auto;padding:6px 16px 90px;text-align:center;font-family:Anton,sans-serif;font-size:18px;color:var(--mute)}
+.fab{position:fixed;left:50%;bottom:14px;transform:translateX(-50%);z-index:30;background:var(--or);color:#151515;text-decoration:none;font-weight:900;padding:13px 30px;box-shadow:0 8px 20px -6px rgba(0,0,0,.5);transition:opacity .2s;white-space:nowrap}
+.fab.hide{opacity:0;pointer-events:none}
+</style>
+<footer class="foot">LING FEI ANNUAL PARTY 2027 · 羊帆起飛 大展身手</footer>
+<a class="fab" id="fab" href="#rsvp">立即填寫回覆</a>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const pad=n=>String(n).padStart(2,'0');
+
+document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b?'true':'false'));
+  document.querySelectorAll('.pane').forEach(p=>p.classList.toggle('on',p.id===b.dataset.p));
+}));
+
+const lb=$('#lb');
+document.querySelectorAll('.gift').forEach(g=>g.addEventListener('click',()=>{
+  $('#lbImg').src=g.querySelector('img').src;$('#lbImg').alt=g.dataset.cap;$('#lbCap').textContent=g.dataset.cap;
+  if(lb.showModal)lb.showModal();
+}));
+$('#lbX').addEventListener('click',()=>lb.close());
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+
+/* ---------- 報名表單 ---------- */
+const MAXF=8;
+const cnt={adults:0,kids:0};
+const drawCnt=()=>{for(const k in cnt){$('#'+k).textContent=cnt[k];document.querySelectorAll('[data-k='+k+'][data-d="-1"]').forEach(b=>b.disabled=cnt[k]<=0);document.querySelectorAll('[data-k='+k+'][data-d="1"]').forEach(b=>b.disabled=cnt[k]>=MAXF)}};
+document.querySelectorAll('.stp button').forEach(b=>b.addEventListener('click',()=>{const k=b.dataset.k;cnt[k]=Math.min(MAXF,Math.max(0,cnt[k]+Number(b.dataset.d)));drawCnt()}));
+drawCnt();
+
+const f=$('#f');
+const val=n=>{const c=f.querySelector('input[name='+n+']:checked');return c?c.value:''};
+const API='https://script.google.com/macros/s/AKfycbzPozqMTLcqvwWngHqFhznYuTBVbzwU_lfKLAFkOjDBKlBcSKmmRmLEVlj7pbqWR90O/exec';
+try{const s=JSON.parse(localStorage.getItem('lf116')||'null');if(s&&s.name){$('#name').value=s.name}}catch(e){}
+
+const show=d=>{
+  const rows=[['姓名',d.name],['攜眷','大人 '+d.adults+' 位、小孩 '+d.kids+' 位'],['交通',d.transport],['POLO 尺寸',d.size]];
+  const dl=$('#doneDl');dl.textContent='';
+  rows.forEach(([a,b])=>{const dt=document.createElement('dt');dt.textContent=a;const dd=document.createElement('dd');dd.textContent=b;dl.append(dt,dd)});
+  f.style.display='none';$('#done').classList.add('on');
+};
+
+f.addEventListener('submit',e=>{
+  e.preventDefault();
+  const d={name:$('#name').value.trim(),adults:cnt.adults,kids:cnt.kids,transport:val('transport'),size:val('size')};
+  let msg='';
+  if(!d.name)msg='請填寫姓名';
+  else if(!d.transport)msg='請選擇如何前往羽球館';
+  else if(!d.size)msg='請選擇 POLO 衫尺寸';
+  $('#err').textContent=msg;if(msg)return;
+  const sb=$('#sb');sb.disabled=true;sb.textContent='送出中…';
+  const ok=()=>{sb.disabled=false;sb.textContent='送出回覆';try{localStorage.setItem('lf116',JSON.stringify({name:d.name}))}catch(e){}show(d)};
+  const fail=er=>{sb.disabled=false;sb.textContent='送出回覆';$('#err').textContent='送出失敗，請稍後再試（'+((er&&er.message)||er)+'）'};
+  fetch(API,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(d)})
+    .then(r=>r.json()).then(j=>{if(j&&j.ok)ok();else fail(j&&j.error||'未知錯誤')}).catch(()=>fail('網路連線失敗'));
+});
+$('#again').addEventListener('click',()=>{$('#done').classList.remove('on');f.style.display='grid';$('#name').focus()});
+
+const fab=$('#fab');
+const io=new IntersectionObserver(es=>es.forEach(x=>fab.classList.toggle('hide',x.isIntersecting)));
+io.observe($('#rsvp'));
+
+/* ---------- 羽球打磚塊 ---------- */
+const cv=$('#cv'),cx=cv.getContext('2d');
+const W=360,H=540,COLS=6,ROWS=5,BW=52,BH=20,GAP=6,TOP=64;
+const ROWC=['#e2384d','#f39200','#f2b705','#2f8fdd','#22a565'];
+const ROWP=[50,40,30,20,10];
+const PW=78,PY=H-46,GAME=180;
+let st='ready',score=0,level=1,drops=0,combo=0,left=GAME,bricks=[],px=W/2,keys={},ball=null,wait=0,last=0,parts=[],prizes=[],pops=[],caught=0;
+const PRIZE=[{k:'coin',n:'金幣',p:20,w:5},{k:'env',n:'紅包',p:50,w:3},{k:'bag',n:'錢袋',p:80,w:2},{k:'ingot',n:'元寶',p:100,w:1}];
+const PRIZE_RATE=.3;
+const pickPrize=()=>{let r=Math.random()*PRIZE.reduce((a,q)=>a+q.w,0);for(const q of PRIZE){if((r-=q.w)<0)return q}return PRIZE[0]};
+const spawn=(x,y)=>{if(Math.random()<PRIZE_RATE)prizes.push({x,y,vy:95+Math.random()*45,sw:Math.random()*6,q:pickPrize()})};
+let best=0;try{best=Number(localStorage.getItem('lf116best'))||0}catch(e){}
+$('#best').textContent=best;
+const fit=()=>{const r=cv.getBoundingClientRect(),dpr=Math.min(2,window.devicePixelRatio||1);cv.width=Math.round(r.width*dpr);cv.height=Math.round(r.height*dpr);cx.setTransform(cv.width/W,0,0,cv.height/H,0,0);render()};
+const ro=new ResizeObserver(fit);ro.observe(cv);
+const build=()=>{bricks=[];const x0=(W-(COLS*BW+(COLS-1)*GAP))/2;for(let r=0;r<ROWS;r++)for(let c=0;c<COLS;c++)bricks.push({x:x0+c*(BW+GAP),y:TOP+r*(BH+GAP),r,on:true})};
+const speed=()=>Math.min(250+level*35,470);
+const serve=()=>{const a=(Math.random()*.6-.3);ball={x:40+Math.random()*(W-80),y:TOP+ROWS*(BH+GAP)+14,vx:Math.sin(a),vy:Math.cos(a)};wait=.7};
+const hud=()=>{const s=Math.ceil(left);$('#gT').textContent=Math.floor(s/60)+':'+pad(s%60);$('#gS').textContent=score;$('#gL').textContent=level+'／'+drops};
+const ov=(h,p,btn,big)=>{const o=$('#ov');o.classList.remove('hide');o.innerHTML='<h3></h3>'+(big!=null?'<div class="big"></div>':'')+'<p></p><button type="button">'+btn+'</button>';o.querySelector('h3').textContent=h;o.querySelector('p').textContent=p;if(big!=null)o.querySelector('.big').textContent=big;o.querySelector('button').addEventListener('click',btn==='繼續'?resume:start)};
+const start=()=>{score=0;level=1;drops=0;combo=0;left=GAME;px=W/2;parts=[];prizes=[];pops=[];caught=0;build();serve();st='play';$('#ov').classList.add('hide');$('#gP').textContent='暫停';hud();last=performance.now();requestAnimationFrame(loop)};
+const pause=()=>{if(st!=='play')return;st='pause';$('#gP').textContent='繼續';ov('暫停中','休息一下，準備好再繼續。','繼續')};
+const resume=()=>{if(st!=='pause')return;st='play';$('#ov').classList.add('hide');$('#gP').textContent='暫停';last=performance.now();requestAnimationFrame(loop)};
+const end=()=>{st='over';if(score>best){best=score;try{localStorage.setItem('lf116best',String(best))}catch(e){}}$('#best').textContent=best;ov('TIME UP!','第 '+level+' 關，接到 '+caught+' 個獎品，掉球 '+drops+' 次。本機最高分 '+best+' 分，1/24 球場上見真章！','再玩一次',score+' 分')};
+const burst=(x,y,c)=>{for(let i=0;i<8;i++)parts.push({x,y,vx:(Math.random()-.5)*200,vy:(Math.random()-.5)*200,t:.5,c})};
+const step=dt=>{
+  left-=dt;if(left<=0){left=0;hud();render();end();return}
+  const kv=(keys.ArrowRight?1:0)-(keys.ArrowLeft?1:0);if(kv)px+=kv*420*dt;
+  px=Math.max(PW/2,Math.min(W-PW/2,px));
+  parts.forEach(p=>{p.x+=p.vx*dt;p.y+=p.vy*dt;p.t-=dt});parts=parts.filter(p=>p.t>0);
+  pops.forEach(p=>{p.y-=40*dt;p.t-=dt});pops=pops.filter(p=>p.t>0);
+  for(const z of prizes){z.y+=z.vy*dt;z.sw+=dt*4;
+    if(!z.got&&z.y>PY-16&&z.y<PY+12&&Math.abs(z.x-px)<PW/2+10){z.got=true;caught++;score+=z.q.p;pops.push({x:z.x,y:PY-24,t:.9,s:'+'+z.q.p+' '+z.q.n});burst(z.x,PY-6,'#ffd34d')}}
+  prizes=prizes.filter(z=>!z.got&&z.y<H+20);
+  if(wait>0){wait-=dt;return}
+  const sp=speed(),n=Math.ceil(sp*dt/4);
+  for(let i=0;i<n;i++){
+    const b=ball,d=sp*dt/n;b.x+=b.vx*d;b.y+=b.vy*d;
+    if(b.x<7){b.x=7;b.vx=Math.abs(b.vx)}if(b.x>W-7){b.x=W-7;b.vx=-Math.abs(b.vx)}
+    if(b.y<7){b.y=7;b.vy=Math.abs(b.vy)}
+    if(b.vy>0&&b.y>PY-8&&b.y<PY+6&&Math.abs(b.x-px)<PW/2+6){
+      const off=(b.x-px)/(PW/2),a=Math.max(-1,Math.min(1,off))*1.05;b.vx=Math.sin(a);b.vy=-Math.cos(a);b.y=PY-8;
+    }
+    if(b.y>H+10){drops++;combo=0;serve();break}
+    for(const k of bricks){if(!k.on)continue;
+      const nx=Math.max(k.x,Math.min(b.x,k.x+BW)),ny=Math.max(k.y,Math.min(b.y,k.y+BH));
+      if((b.x-nx)**2+(b.y-ny)**2<49){
+        k.on=false;combo++;score+=ROWP[k.r]+Math.min(combo-1,10)*5;burst(nx,ny,ROWC[k.r]);spawn(k.x+BW/2,k.y+BH/2);
+        const ox=Math.min(Math.abs(b.x-k.x),Math.abs(b.x-k.x-BW)),oy=Math.min(Math.abs(b.y-k.y),Math.abs(b.y-k.y-BH));
+        if(ox<oy&&(b.x<k.x||b.x>k.x+BW))b.vx=-b.vx;else b.vy=-b.vy;
+        break}}
+    if(!bricks.some(k=>k.on)){score+=100;level++;build();serve();break}
+  }
+};
+const drawShuttle=(x,y,vx,vy)=>{
+  cx.save();cx.translate(x,y);cx.rotate(Math.atan2(vy,vx)-Math.PI/2);
+  cx.fillStyle='rgba(255,255,255,.92)';cx.beginPath();cx.moveTo(-4,-2);cx.lineTo(-10,-20);cx.lineTo(10,-20);cx.lineTo(4,-2);cx.closePath();cx.fill();
+  cx.strokeStyle='rgba(21,21,21,.35)';cx.lineWidth=1;for(const t of[-5,0,5]){cx.beginPath();cx.moveTo(t*.6,-3);cx.lineTo(t*1.5,-19);cx.stroke()}
+  cx.fillStyle='#f39200';cx.fillRect(-5,-4,10,3);
+  cx.fillStyle='#fff';cx.beginPath();cx.arc(0,2,5.5,0,Math.PI*2);cx.fill();cx.restore();
+};
+const drawRacket=x=>{
+  cx.save();cx.translate(x,PY);
+  cx.fillStyle='#333';cx.fillRect(PW/2-2,4,34,7);cx.fillStyle='#f39200';cx.fillRect(PW/2+18,3,18,9);
+  cx.beginPath();cx.ellipse(0,4,PW/2,11,0,0,Math.PI*2);cx.fillStyle='rgba(255,255,255,.08)';cx.fill();
+  cx.save();cx.clip();cx.strokeStyle='rgba(255,255,255,.45)';cx.lineWidth=1;for(let i=-PW/2;i<PW/2;i+=7){cx.beginPath();cx.moveTo(i,-8);cx.lineTo(i,16);cx.stroke()}for(let j=-6;j<16;j+=5){cx.beginPath();cx.moveTo(-PW/2,j);cx.lineTo(PW/2,j);cx.stroke()}cx.restore();
+  cx.lineWidth=4;cx.strokeStyle='#f39200';cx.beginPath();cx.ellipse(0,4,PW/2,11,0,0,Math.PI*2);cx.stroke();cx.restore();
+};
+const drawPrize=z=>{
+  const x=z.x+Math.sin(z.sw)*3,y=z.y;cx.save();cx.translate(x,y);cx.rotate(Math.sin(z.sw)*.18);cx.scale(1.35,1.35);
+  if(z.q.k==='coin'){cx.fillStyle='#f2b705';cx.beginPath();cx.arc(0,0,9,0,Math.PI*2);cx.fill();cx.strokeStyle='#b8860b';cx.lineWidth=2;cx.stroke();cx.fillStyle='#151515';cx.fillRect(-2.5,-2.5,5,5)}
+  else if(z.q.k==='env'){cx.fillStyle='#e2384d';cx.fillRect(-8,-11,16,22);cx.fillStyle='#b8222f';cx.beginPath();cx.moveTo(-8,-11);cx.lineTo(0,-3);cx.lineTo(8,-11);cx.fill();cx.fillStyle='#ffd34d';cx.beginPath();cx.arc(0,-3,3,0,Math.PI*2);cx.fill();cx.font='bold 9px "Noto Sans TC",sans-serif';cx.textAlign='center';cx.fillText('福',0,9)}
+  else if(z.q.k==='bag'){cx.fillStyle='#d9a441';cx.beginPath();cx.ellipse(0,3,10,9,0,0,Math.PI*2);cx.fill();cx.beginPath();cx.moveTo(-5,-5);cx.lineTo(-8,-12);cx.lineTo(8,-12);cx.lineTo(5,-5);cx.fill();cx.fillStyle='#e2384d';cx.fillRect(-6,-7,12,3);cx.fillStyle='#7a4f0e';cx.font='bold 9px "Noto Sans TC",sans-serif';cx.textAlign='center';cx.fillText('福',0,7)}
+  else{cx.fillStyle='#f2b705';cx.beginPath();cx.moveTo(-13,-2);cx.quadraticCurveTo(0,4,13,-2);cx.lineTo(9,7);cx.lineTo(-9,7);cx.closePath();cx.fill();cx.fillStyle='#ffd34d';cx.beginPath();cx.ellipse(0,-3,6,5,0,Math.PI,0);cx.fill();cx.strokeStyle='#b8860b';cx.lineWidth=1.5;cx.beginPath();cx.moveTo(-13,-2);cx.quadraticCurveTo(0,4,13,-2);cx.stroke()}
+  cx.restore();
+};
+const render=()=>{
+  cx.fillStyle='#151515';cx.fillRect(0,0,W,H);
+  cx.strokeStyle='rgba(255,255,255,.12)';cx.lineWidth=2;cx.strokeRect(18,40,W-36,H-60);cx.beginPath();cx.moveTo(W/2,40);cx.lineTo(W/2,H-20);cx.moveTo(18,H*.62);cx.lineTo(W-18,H*.62);cx.stroke();
+  cx.fillStyle='rgba(255,255,255,.07)';cx.font='bold 40px Anton, sans-serif';cx.textAlign='center';cx.fillText('LING FEI 2027',W/2,H*.5);
+  for(const k of bricks){if(!k.on)continue;cx.fillStyle=ROWC[k.r];cx.fillRect(k.x,k.y,BW,BH);cx.fillStyle='rgba(255,255,255,.25)';cx.fillRect(k.x,k.y,BW,3);cx.fillStyle='rgba(0,0,0,.25)';cx.fillRect(k.x,k.y+BH-3,BW,3)}
+  parts.forEach(p=>{cx.globalAlpha=Math.max(0,p.t*2);cx.fillStyle=p.c;cx.fillRect(p.x-2,p.y-2,4,4)});cx.globalAlpha=1;
+  prizes.forEach(drawPrize);
+  drawRacket(px);
+  cx.textAlign='center';cx.font='bold 14px "Noto Sans TC", sans-serif';pops.forEach(p=>{cx.globalAlpha=Math.min(1,p.t*1.6);cx.fillStyle='#ffd34d';cx.fillText(p.s,p.x,p.y)});cx.globalAlpha=1;
+  if(ball&&st!=='ready'){if(wait>0){cx.globalAlpha=.4+.6*Math.abs(Math.sin(wait*12))}drawShuttle(ball.x,ball.y,ball.vx,ball.vy);cx.globalAlpha=1}
+  if(combo>1&&st==='play'){cx.fillStyle='#f39200';cx.font='bold 18px "Noto Sans TC", sans-serif';cx.textAlign='right';cx.fillText(combo+' 連擊！',W-24,30)}
+};
+const loop=now=>{if(st!=='play')return;const dt=Math.min(.05,(now-last)/1000);last=now;step(dt);if(st==='play'){render();hud();requestAnimationFrame(loop)}};
+const aim=e=>{const r=cv.getBoundingClientRect();px=(e.clientX-r.left)/r.width*W};
+cv.addEventListener('pointermove',aim);cv.addEventListener('pointerdown',e=>{aim(e);try{cv.setPointerCapture(e.pointerId)}catch(er){}});
+window.addEventListener('keydown',e=>{if(st==='play'&&(e.key==='ArrowLeft'||e.key==='ArrowRight')){keys[e.key]=true;e.preventDefault()}});
+window.addEventListener('keyup',e=>{keys[e.key]=false});
+document.addEventListener('visibilitychange',()=>{if(document.hidden)pause()});
+$('#gGo').addEventListener('click',start);
+$('#gR').addEventListener('click',start);
+$('#gP').addEventListener('click',()=>st==='play'?pause():st==='pause'?resume():null);
+build();hud();render();
+}
+</script>
+</body>
+</html>
